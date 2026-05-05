@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Prompts for Performance Marketing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section h2 {
+      border-bottom: 2px solid #334155;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+      position: relative;
+    }
+
+    .prompt {
+      background: #0f172a;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      white-space: pre-wrap;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #38bdf8;
+      color: black;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #334155;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>AI Prompts for Performance Marketing</h1>
+  <p>Interactive reference for campaign analysis, optimization & growth</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>📊 Campaign Analysis</h2>
+
+    <div class="card">
+      <span class="tag">Data Analysis</span>
+      <div class="prompt" id="p1">
+You are a performance marketing analyst. Analyze this dataset and identify:
+- Top performing campaign by ROAS  
+- Worst performing segment  
+- 3 actionable recommendations to improve performance
+      </div>
+      <button onclick="copyText('p1')">Copy</button>
+    </div>
+
+    <div class="card">
+      <span class="tag">Problem Solving</span>
+      <div class="prompt" id="p2">
+CTR is high but conversion rate is low. What are the possible reasons and how would you fix them?
+      </div>
+      <button onclick="copyText('p2')">Copy</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>💰 Budget & Optimization</h2>
+
+    <div class="card">
+      <span class="tag">Strategy</span>
+      <div class="prompt" id="p3">
+Given this campaign data, how would you reallocate budget to maximize ROAS? Explain your reasoning.
+      </div>
+      <button onclick="copyText('p3')">Copy</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🧠 Growth & Full Funnel</h2>
+
+    <div class="card">
+      <span class="tag">Growth Strategy</span>
+      <div class="prompt" id="p4">
+Suggest full-funnel improvements (top, middle, bottom) for an e-commerce brand struggling with low sales despite high traffic.
+      </div>
+      <button onclick="copyText('p4')">Copy</button>
+    </div>
+
+    <div class="card">
+      <span class="tag">Experimentation</span>
+      <div class="prompt" id="p5">
+Give me 5 A/B test ideas to improve CTR for a Google Search campaign.
+      </div>
+      <button onclick="copyText('p5')">Copy</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>✍️ Ad Copy & Creative</h2>
+
+    <div class="card">
+      <span class="tag">Creative</span>
+      <div class="prompt" id="p6">
+Generate 5 high-converting Meta ad copies for a fashion brand. Include urgency, social proof, and a clear CTA.
+      </div>
+      <button onclick="copyText('p6')">Copy</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📄 Reporting</h2>
+
+    <div class="card">
+      <span class="tag">Client Reporting</span>
+      <div class="prompt" id="p7">
+Summarize this campaign performance into a client-ready report with:
+- Key insights  
+- Issues  
+- Next steps
+      </div>
+      <button onclick="copyText('p7')">Copy</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function copyText(id) {
+    const text = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text);
+    alert("Copied!");
+  }
+</script>
+
+</body>
+</html>
